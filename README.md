@@ -119,3 +119,15 @@ Medidas de Mitigação Recomendadas
 
 
 VulnerabilidadeRecomendação PrincipalImpacto na PrevençãoSenhas default / fracasPolítica de senhas fortes + expiração periódicaEvita sucesso em ataques rápidosFTP anônimo ou sem criptografiaDesativar FTP → usar SFTP / FTPSElimina exposição de credenciaisFormulário web sem proteçãoCAPTCHA, rate limiting, lockout após 5 tentativasBloqueia ataques automatizadosSMB exposto sem autenticação forteDesativar SMBv1, usar NTLMv2 ou Kerberos, firewallReduz superfície de ataqueAusência de monitoramentoImplementar fail2ban, IDS/IPS, logs centralizadosDetecta e bloqueia tentativas em tempo real
+
+
+## O que aprendi / conceitos praticados
+- Auditoria de senhas fracas em serviços FTP, HTTP e SMB em rede isolada
+- Uso do Medusa para força bruta controlada e leitura dos resultados
+- Mitigações: senhas fortes, bloqueio de tentativas, MFA e desativar serviços desnecessários
+
+## Tecnologias
+- Kali Linux, Medusa, Metasploitable 2, VirtualBox (rede host-only)
+
+## Como rodar
+Este repositório é um relatório de laboratório, não um programa executável. Para reproduzir, monte o ambiente isolado descrito acima (Kali + Metasploitable em rede host-only, sem internet) e siga os passos do relatório. Nunca execute testes assim em sistemas de terceiros ou sem autorização.
